@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda - La Antorcha | Smallville High</title>
+    <link rel="icon" href="img/Icon.png" type="image/png">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pirata+One&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="estilo.css">
+
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-antorcha shadow-sm py-2">
+
+        <div class="container">
+
+            <a class="navbar-brand text-warning d-flex align-items-center" href="index.html">
+                <img src="img/Icon.png" alt="Logo La Antorcha" class="logo-navbar me-2">
+                <div class="d-flex flex-column">
+                    <span>LA ANTORCHA</span>
+                    <small class="sub-marca text-light">SMALLVILLE HIGH SCHOOL • VOL. 53</small>
+                </div>
+            </a>
+
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <ul class="navbar-nav me-auto ms-lg-3 gap-lg-1">
+                    <li class="nav-item"><a class="nav-link " href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="nosotros.html">Redacción</a></li>
+                    <li class="nav-item"><a class="nav-link active fw-bold" href="tienda.html">Apoya al Diario</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">Buzón de Pistas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Muro de lo Extraño</a></li>
+                    <li class="nav-item"><a class="nav-link" href="noticias.html">Boletines</a></li>
+                </ul>
+
+                <form class="d-flex mt-2 mt-lg-0" role="search">
+                    <input class="form-control form-control-sm me-2 buscador-retro" type="search" placeholder="Buscar archivos...">
+                    <button class="btn btn-warning btn-sm fw-bold boton-retro" type="submit">Buscar</button>
+                </form>
+            </div>
+
+        </div>
+
+    </nav>
+
+    <div class="bg-dark text-white py-1 border-bottom border-warning">
+        <div class="container d-flex align-items-center small">
+            <span class="badge bg-warning text-dark fw-bold me-2 rounded-0">ÚLTIMA HORA</span>
+            <div class="cintillo-contenedor flex-grow-1">
+                <span class="texto-movil">Apagón inexplicable afecta la zona norte de Smallville — Envía tus reportes al Salón 204.</span>
+            </div>
+        </div>
+    </div>
+
+
+    <main class="container my-5">
+        
+        <div class="d-flex justify-content-end mb-4">
+            <div class="bg-dark text-white px-3 py-2 rounded d-inline-flex flex-wrap justify-content-center align-items-center gap-2 shadow-sm caja-radio">
+                <span class="badge bg-warning text-dark fw-bold rounded-0"><i class="bi bi-broadcast"></i> EN VIVO</span>
+                <small class="fw-bold me-1">Radio Smallville:</small>
+                <audio controls src="audio/Dontdreamitsover.mp3" class="reproductor-oscuro"></audio>
+            </div>
+        </div>
+
+        <div class="row align-items-center mb-5 g-4">
+        <div class="text-center mb-4">
+            <h1 class="fw-bold text-uppercase">Tienda Oficial de La Antorcha</h1>
+            <p class="text-muted mt-2">La dirección escolar volvió a recortar nuestro presupuesto para dárselo al equipo de fútbol (sí, incluso ahora que Clark es la estrella del equipo). Ayuda a financiar la verdad en Smallville adquiriendo nuestras ediciones y equipo.</p>
+        </div>
+
+        <ul class="nav nav-tabs mb-4" id="tabsTienda" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active fw-bold text-dark" id="ediciones-tab" data-bs-toggle="tab" data-bs-target="#ediciones" type="button" role="tab">
+                    Ediciones y Prensa
+                </button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link fw-bold text-danger" id="equipo-tab" data-bs-toggle="tab" data-bs-target="#equipo" type="button" role="tab">
+                    Equipo de Investigación <span class="badge bg-warning text-dark ms-1">Novedad</span>
+                </button>
+            </li>
+        </ul>
+
+        <div class="tab-content" id="contenidoTabsTienda">
+            
+            <div class="tab-pane fade show active" id="ediciones" role="tabpanel">
+                <h4 class="fw-bold mb-3">Archivos Impresos y Suscripciones</h4>
+                
+                <div class="row row-cols-1 row-cols-md-3 g-4">
+                    
+                    <div class="col">
+                        <div class="card h-100 borde-antorcha caja-noticia shadow-sm position-relative">
+                            <span class="badge bg-danger position-absolute top-0 end-0 m-2">Oferta -15%</span>
+                            <img src="img/Reimpresion.jpeg" class="card-img-top noticia-img" alt="Edición Especial Lluvia de 1989">
+                            <div class="card-body text-center">
+                                <h5 class="card-title fw-bold">Edición Especial: Lluvia de 1989</h5>
+                                <p class="card-text small text-muted">Reimpresión histórica del número de octubre de 1989 con los reportes originales del caos, testimonios de los rescates y el mapa oficial de impacto de los meteoritos.</p>
+                            </div>
+                            <div class="card-footer bg-white border-top-0 d-flex justify-content-between align-items-center pb-3">
+                                <span class="fw-bold text-danger fs-5">$ 12.00</span>
+                                <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" data-bs-placement="top" title="Incluye mapa desplegable de impactos en Smallville">
+                                    <i class="bi bi-info-circle"></i> Detalles
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card h-100 borde-antorcha caja-noticia shadow-sm position-relative">
+                            <span class="badge bg-danger position-absolute top-0 end-0 m-2">Oferta -10%</span>
+                            <img src="img/Suscripcion.jpeg" class="card-img-top noticia-img" alt="Suscripción Semestral La Antorcha">
+                            <div class="card-body text-center">
+                                <h5 class="card-title fw-bold">Suscripción Semestral La Antorcha</h5>
+                                <p class="card-text small text-muted">Recibe cada viernes la edición impresa directamente en tu casillero de la preparatoria antes de que la dirección intente censurarla.</p>
+                            </div>
+                            <div class="card-footer bg-white border-top-0 d-flex justify-content-between align-items-center pb-3">
+                                <span class="fw-bold text-danger fs-5">$ 15.00</span>
+                                <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" data-bs-placement="top" title="20 ediciones semanales entregadas en tu casillero">
+                                    <i class="bi bi-info-circle"></i> Detalles
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card h-100 borde-antorcha caja-noticia shadow-sm">
+                            <img src="img/Compendio.jpeg" class="card-img-top noticia-img" alt="Compendio Muro de lo Extraño">
+                            <div class="card-body text-center">
+                                <h5 class="card-title fw-bold">Compendio: Muro de lo Extraño</h5>
+                                <p class="card-text small text-muted">Recopilación encuadernada con fotografías, recortes y expedientes de los fenómenos de meteorito investigados por Chloe Sullivan desde 1989.</p>
+                            </div>
+                            <div class="card-footer bg-white border-top-0 d-flex justify-content-between align-items-center pb-3">
+                                <span class="fw-bold text-danger fs-5">$ 25.00</span>
+                                <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" data-bs-placement="top" title="Más de 150 páginas de recortes clasificados">
+                                    <i class="bi bi-info-circle"></i> Detalles
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="tab-pane fade" id="equipo" role="tabpanel">
+                <h4 class="fw-bold mb-3">Categoría Equipamiento de Reportero</h4>
+                
+                <div class="row row-cols-1 row-cols-md-3 g-4">
+                    
+                    <div class="col">
+                        <div class="card h-100 borde-antorcha caja-noticia shadow-sm">
+                            <img src="img/Camara.jpeg" class="card-img-top noticia-img" alt="Cámara Réflex de Prensa 35mm">
+                            <div class="card-body text-center">
+                                <h5 class="card-title fw-bold">Cámara Réflex de Prensa 35mm</h5>
+                                <p class="card-text small text-muted">Ideal para capturar evidencia nocturna cerca de la Planta 3 de LuthorCorp o en las Cuevas Kawatche sin depender del flash del celular.</p>
+                            </div>
+                            <div class="card-footer bg-white border-top-0 d-flex justify-content-between align-items-center pb-3">
+                                <span class="fw-bold text-success fs-5">$ 85.00</span>
+                                <button type="button" class="btn btn-success btn-sm" data-bs-toggle="tooltip" data-bs-placement="top" title="Lente 50mm f/1.8 + rollo B&N 400 ISO">
+                                    Ver Especificaciones
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card h-100 borde-antorcha caja-noticia shadow-sm">
+                            <img src="img/Libreta.png" class="card-img-top noticia-img" alt="Libreta de Notas Salón 204">
+                            <div class="card-body text-center">
+                                <h5 class="card-title fw-bold">Libreta de Notas "Salón 204"</h5>
+                                <p class="card-text small text-muted">Tapa dura resistente al agua y al barro de Kansas. Incluye el sello oficial de La Antorcha y espacio para anotar pistas confidenciales.</p>
+                            </div>
+                            <div class="card-footer bg-white border-top-0 d-flex justify-content-between align-items-center pb-3">
+                                <span class="fw-bold text-success fs-5">$ 8.50</span>
+                                <button type="button" class="btn btn-success btn-sm" data-bs-toggle="tooltip" data-bs-placement="top" title="120 hojas rayadas de papel reciclado y cierre elástico">
+                                    Ver Especificaciones
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card h-100 borde-antorcha caja-noticia shadow-sm">
+                            <img src="img/Jersey.jpeg" class="card-img-top noticia-img" alt="Jersey Oficial #8 - Smallville Crows">
+                            <div class="card-body text-center">
+                                <h5 class="card-title fw-bold">Jersey Oficial #8 - Smallville Crows (Edición Limitada)</h5>
+                                <p class="card-text small text-muted">Réplica exacta del uniforme que usa nuestro propio reportero estrella, Clark Kent, cuando no desaparece misteriosamente a mitad del partido. Todo lo recaudado financia La Antorcha.</p>
+                            </div>
+                            <div class="card-footer bg-white border-top-0 d-flex justify-content-between align-items-center pb-3">
+                                <span class="fw-bold text-success fs-5">$ 35.00</span>
+                                <button type="button" class="btn btn-success btn-sm" data-bs-toggle="tooltip" data-bs-placement="top" title="100% poliéster deportivo rojo y dorado, tallas S, M, L y XL">
+                                    Ver Especificaciones
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+        
+    </main>
+
+    <footer class="bg-dark text-white text-center py-4 mt-auto footer-antorcha">
+        <div class="container">
+            <p class="mb-1 small">Periódico La Antorcha — Siempre cerca de la verdad.</p>
+            <p class="mb-0 sub-footer">© 2004-2005 The Smallville Torch | Editado por Chloe Sullivan desde el Salón 204 • Smallville High School, Condado de Lowell, Kansas.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+
+    <script>
+        const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+        const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl));
+    </script>
+
+</body>
+</html>

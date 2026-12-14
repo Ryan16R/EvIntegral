@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boletines y Alertas - La Antorcha | Smallville High</title>
+    <link rel="icon" href="img/Icon.png" type="image/png">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pirata+One&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="estilo.css">
+
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-antorcha shadow-sm py-2">
+
+        <div class="container">
+
+            <a class="navbar-brand text-warning d-flex align-items-center" href="index.html">
+                <img src="img/Icon.png" alt="Logo La Antorcha" class="logo-navbar me-2">
+                <div class="d-flex flex-column">
+                    <span>LA ANTORCHA</span>
+                    <small class="sub-marca text-light">SMALLVILLE HIGH SCHOOL • VOL. 53</small>
+                </div>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+   
+                <ul class="navbar-nav me-auto ms-lg-3 gap-lg-1">
+                    <li class="nav-item"><a class="nav-link " href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="nosotros.html">Redacción</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tienda.html">Apoya al Diario</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">Buzón de Pistas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Muro de lo Extraño</a></li>
+                    <li class="nav-item"><a class="nav-link active fw-bold" href="noticias.html">Boletines</a></li>
+                </ul>
+
+                <form class="d-flex mt-2 mt-lg-0" role="search">
+                    <input class="form-control form-control-sm me-2 buscador-retro" type="search" placeholder="Buscar archivos...">
+                    <button class="btn btn-warning btn-sm fw-bold boton-retro" type="submit">Buscar</button>
+                </form>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <div class="bg-dark text-white py-1 border-bottom border-warning">
+        <div class="container d-flex align-items-center small">
+            <span class="badge bg-warning text-dark fw-bold me-2 rounded-0">ÚLTIMA HORA</span>
+            <div class="cintillo-contenedor flex-grow-1">
+                <span class="texto-movil">Apagón inexplicable afecta la zona norte de Smallville — Envía tus reportes al Salón 204.</span>
+            </div>
+        </div>
+    </div>
+
+    <main class="container my-5">
+
+        <div class="d-flex justify-content-end mb-4">
+            <div class="bg-dark text-white px-3 py-2 rounded d-inline-flex flex-wrap justify-content-center align-items-center gap-2 shadow-sm caja-radio">
+                <span class="badge bg-warning text-dark fw-bold rounded-0"><i class="bi bi-broadcast"></i> EN VIVO</span>
+                <small class="fw-bold me-1">Radio Smallville:</small>
+                <audio controls src="audio/Angelsordevils.mp3" class="reproductor-oscuro"></audio>
+            </div>
+        </div>
+
+        <div class="text-center mb-5">
+            <h1 class="fw-bold text-uppercase">Boletines y Alertas de Smallville</h1>
+            <p class="text-muted mt-2">Mantente informado sobre ediciones especiales, incidentes en el pueblo y comunicados de la redacción.</p>
+        </div>
+
+        <div class="row g-4">
+            
+            <div class="col-lg-7">
+                <h4 class="fw-bold mb-3">Alertas Categorizadas</h4>
+
+                <ul class="nav nav-tabs mb-3" id="tabsAlertas" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active fw-bold text-dark small" id="todas-tab" data-bs-toggle="tab" data-bs-target="#todas" type="button" role="tab">
+                            <i class="bi bi-list-ul me-1"></i> Todas (3)
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link fw-bold text-success small" id="exito-tab" data-bs-toggle="tab" data-bs-target="#exito" type="button" role="tab">
+                            <i class="bi bi-check-circle-fill me-1"></i> Éxito (1)
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link fw-bold text-danger small" id="critico-tab" data-bs-toggle="tab" data-bs-target="#critico" type="button" role="tab">
+                            <i class="bi bi-exclamation-triangle-fill me-1"></i> Crítico (1)
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link fw-bold text-warning small" id="aviso-tab" data-bs-toggle="tab" data-bs-target="#aviso" type="button" role="tab">
+                            <i class="bi bi-exclamation-circle-fill me-1"></i> Aviso (1)
+                        </button>
+                    </li>
+                </ul>
+
+                <div class="tab-content bg-white p-4 rounded border shadow-sm borde-antorcha" id="contenidoAlertas">
+                    
+                    <div class="tab-pane fade show active" id="todas" role="tabpanel">
+                        <h6 class="fw-bold mb-3">Registro Completo de Avisos</h6>
+                        
+                        <div class="alert alert-success small" role="alert">
+                            <strong>[Éxito]</strong> Edición especial aniversario de la Lluvia de Meteoritos del 89 lista en el Salón 204 (antes de que la dirección la confisque).
+                        </div>
+                        
+                        <div class="alert alert-danger small" role="alert">
+                            <strong>[Crítico]</strong> Corte de energía en todo el condado y actividad sospechosa de camiones de LuthorCorp cerca de la Planta 3. Eviten la zona.
+                        </div>
+                        
+                        <div class="alert alert-warning small mb-0" role="alert">
+                            <strong>[Aviso]</strong> El buzón digital de pistas para el Muro de lo Extraño estará en mantenimiento este fin de semana.
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="exito" role="tabpanel">
+                        <h6 class="fw-bold mb-3 text-success">Reportes Confirmados y Logros</h6>
+                        <div class="alert alert-success small mb-0" role="alert">
+                            <strong>[Éxito]</strong> Edición especial aniversario de la Lluvia de Meteoritos del 89 lista en el Salón 204 (antes de que la dirección la confisque).
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="critico" role="tabpanel">
+                        <h6 class="fw-bold mb-3 text-danger">Alertas de Emergencia en Smallville</h6>
+                        <div class="alert alert-danger small mb-0" role="alert">
+                            <strong>[Crítico]</strong> Corte de energía en todo el condado y actividad sospechosa de camiones de LuthorCorp cerca de la Planta 3. Eviten la zona.
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="aviso" role="tabpanel">
+                        <h6 class="fw-bold mb-3 text-warning">Comunicados de la Redacción</h6>
+                        <div class="alert alert-warning small mb-0" role="alert">
+                            <strong>[Aviso]</strong> El buzón digital de pistas para el Muro de lo Extraño estará en mantenimiento este fin de semana.
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="col-lg-5">
+                <h4 class="fw-bold mb-3">Novedades Frecuentes</h4>
+
+                <div class="accordion shadow-sm" id="acordeonNovedades">
+                    
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="titulo1">
+                            <button class="accordion-button fw-bold small" type="button" data-bs-toggle="collapse" data-bs-target="#pregunta1" aria-expanded="true" aria-controls="pregunta1">
+                                ¿Cuándo sale la próxima edición impresa?
+                            </button>
+                        </h2>
+                        <div id="pregunta1" class="accordion-collapse collapse show" data-bs-parent="#acordeonNovedades">
+                            <div class="accordion-body small text-muted">
+                                El próximo número especial se distribuirá el <strong>18 de Diciembre</strong> en los pasillos de Smallville High. Revisa nuestro blog para adelantos exclusivos.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="titulo2">
+                            <button class="accordion-button collapsed fw-bold small" type="button" data-bs-toggle="collapse" data-bs-target="#pregunta2" aria-expanded="false" aria-controls="pregunta2">
+                                ¿Cómo envío una pista anónima a la redacción?
+                            </button>
+                        </h2>
+                        <div id="pregunta2" class="accordion-collapse collapse" data-bs-parent="#acordeonNovedades">
+                            <div class="accordion-body small text-muted">
+                                Puedes usar el formulario en la sección <strong>Buzón de Pistas</strong> marcando la casilla confidencial o dejar un sobre debajo de la puerta del Salón 204.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="titulo3">
+                            <button class="accordion-button collapsed fw-bold small" type="button" data-bs-toggle="collapse" data-bs-target="#pregunta3" aria-expanded="false" aria-controls="pregunta3">
+                                ¿Hay convocatorias para nuevos reporteros?
+                            </button>
+                        </h2>
+                        <div id="pregunta3" class="accordion-collapse collapse" data-bs-parent="#acordeonNovedades">
+                            <div class="accordion-body small text-muted">
+                                ¡Sí! Buscamos fotógrafos y redactores para cubrir los partidos de los Crows y los archivos de la ciudad. Habla con Chloe Sullivan después de clases.
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+
+    <footer class="bg-dark text-white text-center py-4 mt-auto footer-antorcha">
+        <div class="container">
+            <p class="mb-1 small">Periódico La Antorcha — Siempre cerca de la verdad.</p>
+            <p class="mb-0 sub-footer">© 2004-2005 The Smallville Torch | Editado por Chloe Sullivan desde el Salón 204 • Smallville High School, Condado de Lowell, Kansas.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+
+</body>
+</html>
